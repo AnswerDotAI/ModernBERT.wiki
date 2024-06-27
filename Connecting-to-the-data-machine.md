@@ -24,4 +24,4 @@ To check if it is on:
 
 To connect to it:
 
-    ssh -l azureuser hunter
+    ssh hunter
